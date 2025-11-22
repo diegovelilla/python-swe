@@ -13,7 +13,7 @@ A concise collection of projects for practicing software engineering focused on 
 ## TDD Task Manager API (**FastAPI**, **Pydantic**, **SQLite**, **JWT**, **Docker**, **Pytest**)
 
 A CRUD tasks API with authentication and persistence to learn FastAPI fundamentals developed following TDD.
-- [Fast API Repo](https://github.com/diegovelilla/tdd-task-manager-api)
+- [TDD Task Manager API](https://github.com/diegovelilla/tdd-task-manager-api)
 
 ## Search API Cache Layer (**FastAPI**, **Redis**, **Docker**)
 
